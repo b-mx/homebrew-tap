@@ -1,8 +1,8 @@
 class Peerlight < Formula
   desc "Menu bar app to run multiple WireGuard tunnels"
   homepage "https://github.com/b-mx/peerlight"
-  url "https://github.com/b-mx/peerlight/releases/download/v1.1.0/peerlight-1.1.0.tar.gz"
-  sha256 "2330892297f9a04bbc6e72d19237e7da1f2d7ebfe14dbdfc450d4a611df81fe8"
+  url "https://github.com/b-mx/peerlight/releases/download/v1.2.0/peerlight-1.2.0.tar.gz"
+  sha256 "526b0d36347ab35df69ae59509f37b57c5ab07b071ee884d4f0d92c6a6cffecc"
   license "Apache-2.0"
 
   depends_on "just" => :build
